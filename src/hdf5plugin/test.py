@@ -951,7 +951,7 @@ class TestRegisterFilter(BaseTestHDF5PluginRW):
     def _simple_test(self, filter_name: str):
         if filter_name in ("fcidecomp", "htj2k"):
             self._test(filter_name, dtype=numpy.uint8)
-        elif filter_name in ("sz", "zfp"):
+        elif filter_name in ("sperr", "sz", "zfp"):
             self._test(filter_name, dtype=numpy.float32, lossless=False)
         else:
             self._test(filter_name)
